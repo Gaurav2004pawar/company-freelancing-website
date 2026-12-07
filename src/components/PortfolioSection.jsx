@@ -6,7 +6,7 @@ const spotlights = [
   { category: 'Outdoor media', project: projects[0], description: 'Hoarding placements can help keep your message visible across the locations that matter to your campaign.' },
   { category: 'Mobile campaigns', project: projects[1], description: 'Take campaign creative into selected neighbourhoods, routes and events with mobile branding formats.' },
   { category: 'Digital screens', project: projects[4], description: 'Schedule visual creative in digital screen environments and public venues.' },
-  { category: 'Print & performance', project: projects[6], description: 'Extend your campaign through print placements and digital marketing channels.' },
+  { category: 'Print media', project: projects[6], description: 'Extend your campaign through print placements and consistent brand communication.' },
 ]
 
 export default function PortfolioSection() {

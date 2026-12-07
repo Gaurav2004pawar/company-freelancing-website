@@ -9,7 +9,7 @@ export default function HeroSection() {
         <div className="hero-copy">
           <div className="ref-hero-kicker"><i /> Advertising across Maharashtra</div>
           <h1>Your Brand,<br /><span>Our Reach.</span><br />Be Seen Everywhere.</h1>
-          <p className="hero-intro">Complete advertising and marketing solutions across Maharashtra. From outdoor hoardings to digital performance campaigns, we help your brand reach the right audience.</p>
+          <p className="hero-intro">Complete advertising and marketing solutions across Maharashtra. From outdoor hoardings to digital screens, we help your brand reach the right audience.</p>
           <div className="hero-actions">
             <a className="button button-orange" href="#contact">Start your campaign <ArrowIcon diagonal /></a>
             <a className="button ref-hero-secondary" href="#services">Explore services <ArrowIcon /></a>

@@ -15,7 +15,7 @@ const reasons = [
   ['03', 'Local targeting', 'Place your brand across Maharashtra or focus on selected markets.'],
   ['04', 'End-to-end support', 'Coordinate formats, scheduling and campaign execution.'],
   ['05', 'Brand visibility', 'Build repeated awareness through the right mix of placements.'],
-  ['06', 'Performance marketing', 'Google Ads, Meta campaigns and lead generation support.'],
+  ['06', 'Flexible campaign planning', 'Formats, locations and schedules tailored to your campaign needs.'],
 ]
 
 const campaignSteps = [
@@ -28,8 +28,7 @@ const campaignSteps = [
 const mediaFormats = [
   ['Outdoor', 'Hoardings · Bus shelters'],
   ['Mobile', 'Branding vans · LED vans'],
-  ['Digital', 'Screens · Digital campaigns'],
-  ['Performance', 'Google Ads · Meta Ads'],
+  ['Digital', 'LED screens · Digital displays'],
 ]
 
 const industries = ['Retail & consumer brands', 'Education', 'Real estate', 'Healthcare', 'Automotive', 'Events & entertainment']
@@ -52,11 +51,11 @@ function AboutSection() {
         <div className="ref-about-copy reveal">
           <span className="ref-kicker">Complete media solutions</span>
           <h2>The right format for every <em>brand goal.</em></h2>
-          <p>Digvijay Media combines outdoor, mobile, print, screen and performance channels to build strong campaign coverage.</p>
+          <p>Digvijay Media combines outdoor, mobile, print and digital screen advertising to build strong campaign coverage.</p>
           <p>Our team helps you select locations, formats and campaign strategies that match your audience and budget.</p>
           <a className="ref-text-link" href="#services">More about Digvijay Media <ArrowIcon diagonal /></a>
           <div className="ref-about-points">
-            {['Outdoor hoarding reach', 'Mobile local coverage', 'LED and digital impact', 'Measurable performance'].map((point, index) => (
+            {['Outdoor hoarding reach', 'Mobile local coverage', 'LED and digital impact', 'Campaign reach'].map((point, index) => (
               <div key={point}><span>0{index + 1}</span><p>{point}</p></div>
             ))}
           </div>
@@ -105,7 +104,6 @@ function ServicesSection() {
     { title: 'Outdoor hoardings', description: 'High-impact outdoor hoarding advertising across Maharashtra.', image: '/images/outdoor-hoarding.jpeg', slug: 'outdoor-hoarding-advertising' },
     { title: 'Branding & LED vans', description: 'T-shape, L-shape and LED vans that take your brand into the market.', image: '/images/t-shape-van-icici.jpeg', slug: 't-shape-branding-van' },
     { title: 'Digital screens', description: 'LED displays, digital boards and digital screen advertising.', image: '/images/digital-displays.jpeg', slug: 'digital-display-advertising' },
-    { title: 'Performance marketing', description: 'Google Ads, Meta Ads, lead generation and campaign management.', image: '/images/cycle-advertising-podar.jpeg', slug: 'performance-marketing' },
   ]
 
   return (
@@ -180,7 +178,7 @@ function NetworkSection() {
 }
 
 function MediaTicker() {
-  const formats = ['OUTDOOR MEDIA', 'BRANDING VANS', 'LED CAMPAIGNS', 'BUS STOP ADS', 'PRINT MEDIA', 'PERFORMANCE ADS']
+  const formats = ['OUTDOOR MEDIA', 'BRANDING VANS', 'LED CAMPAIGNS', 'BUS STOP ADS', 'PRINT MEDIA']
   return (
     <section className="ref-ticker" aria-label="Media formats we manage">
       <div className="container"><p>Media formats we manage</p></div>

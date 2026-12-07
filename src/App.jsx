@@ -30,10 +30,10 @@ function AppRoutes() {
 
   useEffect(() => {
     if (location.pathname === '/') {
-      document.title = 'Digvijay Media | Outdoor Advertising & Digital Marketing in Maharashtra'
-      document.querySelector('meta[name="description"]')?.setAttribute('content', 'Digvijay Media is a Pune-based integrated advertising agency delivering outdoor, branding van, hoarding, digital display and performance marketing campaigns across Maharashtra.')
+      document.title = 'Digvijay Media | Outdoor & Digital Display Advertising in Maharashtra'
+      document.querySelector('meta[name="description"]')?.setAttribute('content', 'Digvijay Media is a Pune-based advertising agency delivering outdoor, branding van, hoarding and digital display campaigns across Maharashtra.')
       document.querySelector('meta[property="og:title"]')?.setAttribute('content', 'Digvijay Media | Your Brand, Our Reach')
-      document.querySelector('meta[property="og:description"]')?.setAttribute('content', 'Powerful outdoor advertising and digital marketing solutions across Maharashtra.')
+      document.querySelector('meta[property="og:description"]')?.setAttribute('content', 'Powerful outdoor advertising and digital display solutions across Maharashtra.')
       document.querySelector('meta[property="og:url"]')?.setAttribute('content', 'https://www.digvijaymedia.com/')
       document.querySelector('link[rel="canonical"]')?.setAttribute('href', 'https://www.digvijaymedia.com/')
     }

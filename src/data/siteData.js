@@ -7,7 +7,6 @@ export const services = [
   { title: 'Digital displays & LED screens', slug: 'digital-display-advertising', type: 'Digital', number: '06', description: 'Put your campaign in view on digital screens where people gather and wait.', image: '/images/digital-displays.jpeg', alt: 'Digital advertising screens inside a public venue', featured: false },
   { title: 'Cycle advertising', slug: 'cycle-advertising', type: 'Outdoor', number: '07', description: 'Reach neighbourhoods and local audiences with mobile cycle-led campaigns.', image: '/images/cycle-advertising-podar.jpeg', alt: 'Cycle advertising campaign on a Maharashtra street', featured: false },
   { title: 'Print media & branding', slug: 'print-media-branding', type: 'Print', number: '08', description: 'Bring your brand to life across print placements and campaign materials.', image: '/images/outdoor-hoarding.jpeg', alt: 'Print-led outdoor campaign creative', featured: false },
-  { title: 'Performance marketing', slug: 'performance-marketing', type: 'Digital', number: '09', description: 'Connect outdoor awareness to Google Ads, Meta campaigns and lead generation.', image: '/images/digital-displays.jpeg', alt: 'Digital campaign display screens', featured: false },
 ]
 
 export const serviceDetails = {
@@ -19,7 +18,6 @@ export const serviceDetails = {
   'digital-display-advertising': { eyebrow: 'Digital out-of-home', summary: 'Reach people in public-facing spaces with digital display and LED screen advertising planned around your campaign.', details: ['Screen and venue options based on availability', 'Creative format and duration coordination', 'Campaign scheduling discussion', 'Placement and execution coordination'] },
   'cycle-advertising': { eyebrow: 'Mobile outdoor advertising', summary: 'Bring your campaign closer to neighbourhood audiences with cycle advertising and local, street-level visibility.', details: ['Neighbourhood and audience planning', 'Campaign creative coordination', 'Route and duration discussion', 'Local campaign execution coordination'] },
   'print-media-branding': { eyebrow: 'Print & brand communication', summary: 'Extend your brand presence through print media placements and clear, consistent campaign branding.', details: ['Newspaper and magazine placement discussion', 'Campaign artwork and specifications', 'Media availability and schedule coordination', 'Print campaign planning support'] },
-  'performance-marketing': { eyebrow: 'Digital advertising', summary: 'Make your digital campaigns work alongside your wider brand activity with thoughtful Google Ads, Meta Ads and lead generation support.', details: ['Campaign objective and audience alignment', 'Google Ads and Meta Ads planning', 'Lead generation campaign coordination', 'Ongoing campaign management discussion'] },
 }
 
 export const projects = [
@@ -30,7 +28,6 @@ export const projects = [
   { name: 'Digital display campaigns', type: 'LED screens & digital boards', category: 'Digital', image: '/images/digital-displays.jpeg', alt: 'Digital advertising screens in a public venue' },
   { name: 'Cycle advertising', type: 'Local mobile campaigns', category: 'Transit', image: '/images/cycle-advertising-podar.jpeg', alt: 'Cycle advertising campaign on a street' },
   { name: 'Print media campaigns', type: 'Newspaper & magazine', category: 'Print', image: '/images/outdoor-hoarding.jpeg', alt: 'Campaign creative shown on an outdoor advertising placement' },
-  { name: 'Digital marketing campaigns', type: 'Digital advertising', category: 'Digital', image: '/images/digital-displays.jpeg', alt: 'Digital campaign display creative' },
 ]
 
 export const portfolioFilters = ['All formats', 'Outdoor', 'Transit', 'Digital', 'Print']
