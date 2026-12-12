@@ -67,7 +67,7 @@ export default function ServiceDetailPage({ service }) {
           </div>
         </section>
       </main>
-      <footer className="service-page-footer"><div className="container"><BrandMark homeHref="/" /><span>© {currentYear} Digvijay Media · Pune, Maharashtra</span><a href="mailto:digvijaymedia@gmail.com">digvijaymedia@gmail.com</a></div></footer>
+      <footer className="service-page-footer"><div className="container"><BrandMark homeHref="/" /><span>© {currentYear} Digvijay Media · Pune, Maharashtra</span><a href="mailto:digvijaymediahub@gmail.com">digvijaymediahub@gmail.com</a></div></footer>
       <WhatsAppButton />
     </>
   )

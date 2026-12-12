@@ -11,7 +11,7 @@ export default function SiteFooter() {
         <div className="footer-nav footer-contact">
           <span>GET IN TOUCH</span>
           <a className="footer-contact-link" href="tel:+918446807929"><small>PHONE</small><strong>+91 84468 07929</strong></a>
-          <a className="footer-contact-link" href="mailto:digvijaymedia@gmail.com"><small>EMAIL</small><strong>digvijaymedia@gmail.com</strong></a>
+          <a className="footer-contact-link" href="mailto:digvijaymediahub@gmail.com"><small>EMAIL</small><strong>digvijaymediahub@gmail.com</strong></a>
           <a className="footer-contact-link" href="https://www.instagram.com/digvijay_media/" target="_blank" rel="noreferrer"><small>INSTAGRAM</small><strong>@digvijay_media <ArrowIcon diagonal /></strong></a>
           <a className="footer-contact-link" href="https://www.digvijaymedia.com" target="_blank" rel="noreferrer"><small>WEBSITE</small><strong>www.digvijaymedia.com <ArrowIcon diagonal /></strong></a>
           <a className="footer-contact-link" href="https://www.google.com/maps/search/?api=1&query=SNo.+77+Sai+Krupa+Building%2C+Pune-Solapur+Road%2C+Manjri+BK%2C+Pune%2C+Maharashtra+412307" target="_blank" rel="noreferrer"><small>ADDRESS · OPEN IN MAPS</small><strong>SNo. 77 Sai Krupa Building, Pune-Solapur Road, Manjri BK, Pune, Maharashtra 412307 <ArrowIcon diagonal /></strong></a>
